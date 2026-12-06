@@ -1,0 +1,205 @@
+{
+  "app": {
+    "name": "InterviewAI",
+    "tagline": "Orzuingizdagi ish sari ishonchli qadam.",
+    "skipToContent": "Asosiy mazmunga o‘tish"
+  },
+  "nav": {
+    "primaryNavigation": "Asosiy navigatsiya",
+    "mobileNavigation": "Mobil navigatsiya",
+    "footerNavigation": "Pastki navigatsiya",
+    "dashboard": "Bosh sahifa",
+    "interview": "Virtual suhbat",
+    "questions": "Savollar",
+    "history": "Tarix",
+    "settings": "Sozlamalar",
+    "pricing": "Narxlar",
+    "language": "Tilni tanlang",
+    "languages": {
+      "uz": "O‘zbekcha",
+      "ru": "Русский",
+      "en": "English"
+    }
+  },
+  "landing": {
+    "eyebrow": "Suhbatga tayyorgarlik, sizning qo‘lingizda",
+    "headline": "Ish suhbatiga professional tayyorlaning.",
+    "subhead": "InterviewAI yordamida virtual suhbatlardan o‘ting, texnik va HR savollarini mashq qiling, javoblaringizni tahlil qiling va bilimlaringizni rivojlantiring.",
+    "ctaPrimary": "Suhbatni boshlash",
+    "ctaSecondary": "Demo ko‘rish",
+    "privacyNote": "Tayyorgarlik jarayoni qurilmangizda saqlanadi. Tashqi xizmatlarga ma’lumot yuborilmaydi.",
+    "previewTitle": "Mashq namunasi",
+    "previewSubtitle": "Mahalliy suhbat ko‘rinishi",
+    "previewStatus": "Namuna",
+    "previewInterviewer": "Suhbatdosh",
+    "previewQuestion": "Murakkab vazifani hal qilgan tajribangiz haqida gapirib bering.",
+    "previewYou": "Siz",
+    "previewAnswer": "Vaziyatni qisqacha tasvirlab, o‘z hissangiz va erishilgan natijani tushuntiring.",
+    "previewDraft": "Javob namunasi",
+    "previewSaved": "Namuna",
+    "previewFootnote": "Bu mahsulotning namuna ko‘rinishi. Baholash mashq uchun mo‘ljallangan va ishga qabul qarori emas.",
+    "featuresEyebrow": "Mashq qilish vositalari",
+    "featuresTitle": "Yaxshi suhbatga tayyorgarlikdan boshlanadi",
+    "featuresDescription": "Rejali mashq qiling, javoblarni ko‘rib chiqing va o‘z sur’atingizda rivojlaning.",
+    "features": {
+      "practice": {
+        "title": "Virtual suhbat mashqlari",
+        "description": "Turli yo‘nalishlarda suhbat savollariga yozma yoki ovozli javob berib, mashq jarayonini boshqaring."
+      },
+      "questionBank": {
+        "title": "Texnik va HR savollari",
+        "description": "Kasbiy bilimlar va ish tajribasiga oid savollarni ko‘rib chiqing, keraklilarini saqlang."
+      },
+      "feedback": {
+        "title": "Mahalliy tahlil va qaydlar",
+        "description": "Javoblaringizdagi mavzular bo‘yicha qoidaviy tahlil oling va keyingi mashq uchun eslatmalar yozing."
+      }
+    },
+    "stepsEyebrow": "Oddiy boshlash",
+    "stepsTitle": "Mashqdan ishonch sari",
+    "stepsDescription": "Maqsadingizni tanlang, javob bering va o‘z ustingizda ishlashni davom ettiring.",
+    "steps": {
+      "one": {
+        "title": "Suhbatni sozlang",
+        "description": "Yo‘nalish, tajriba darajasi va mashq uslubini tanlab, o‘zingizga mos mashq yarating."
+      },
+      "two": {
+        "title": "Savollarga javob bering",
+        "description": "Taymer bilan yoki taymersiz, yozma yoki mikrofon orqali savollarga javob bering."
+      },
+      "three": {
+        "title": "Natijani ko‘rib chiqing",
+        "description": "Mahalliy mashq tahlilini o‘qing, javoblaringizni saqlang va keyingi qadamni rejalashtiring."
+      }
+    },
+    "faqEyebrow": "Ko‘p so‘raladigan savollar",
+    "faqTitle": "Boshlashdan oldin bilib oling",
+    "faq": {
+      "local": {
+        "question": "Ma’lumotlarim qayerda saqlanadi?",
+        "answer": "Mashq javoblari va afzalliklaringiz ushbu brauzer va qurilmada saqlanishi uchun mo‘ljallangan. Bu frontend tajribasida hisob yoki server talab qilinmaydi."
+      },
+      "analysis": {
+        "question": "Tahlil haqiqiy sun’iy intellekt tomonidan beriladimi?",
+        "answer": "Yo‘q. Natijalar mahalliy kalit so‘z va qoidalarga asoslangan mashq tahlilidir. Bu demo rejimi bo‘lib, professional yollash yoki sun’iy intellekt bahosi hisoblanmaydi."
+      },
+      "languages": {
+        "question": "Qaysi tillarda foydalanish mumkin?",
+        "answer": "Interfeys o‘zbek, rus va ingliz tillarida ishlaydi. Suhbat savollari tili sozlamalarda mavjud variantlarga bog‘liq."
+      }
+    },
+    "closingTitle": "Keyingi suhbatingizga bugun tayyorlaning",
+    "closingDescription": "Birinchi mashqni boshlang va tayyorgarlikni o‘z sur’atingizda davom ettiring.",
+    "footerNote": "Frontend mahsulot. Barcha mashqlar mahalliy bajariladi."
+  },
+  "setup": {
+    "title": "Suhbatni sozlang",
+    "profession": "Kasb",
+    "experience": "Tajriba darajasi",
+    "language": "Suhbat tili",
+    "difficulty": "Qiyinlik",
+    "questionCount": "Savollar soni",
+    "duration": "Davomiyligi (daqiqa)",
+    "answerMode": "Javob rejimi",
+    "timerEnabled": "Taymerni yoqish",
+    "start": "Suhbatni boshlash"
+  },
+  "experience": {
+    "beginner": "Boshlovchi",
+    "intern": "Amaliyotchi",
+    "junior": "Junior",
+    "middle": "Middle",
+    "senior": "Senior"
+  },
+  "difficulty": {
+    "easy": "Oson",
+    "medium": "O‘rta",
+    "hard": "Qiyin"
+  },
+  "answerMode": {
+    "written": "Yozma",
+    "audio": "Ovozli",
+    "mixed": "Aralash"
+  },
+  "session": {
+    "questionOf": "{current} / {total}-savol",
+    "timeRemaining": "Qolgan vaqt",
+    "answerPlaceholder": "Javobingizni yozing…",
+    "skip": "O‘tkazib yuborish",
+    "next": "Keyingi",
+    "finish": "Yakunlash",
+    "exit": "Suhbatdan chiqish",
+    "recordStart": "Yozishni boshlash",
+    "recordStop": "Yozishni to‘xtatish",
+    "playback": "Yozuvni eshitish",
+    "recordingStatus": "Ovoz yozilmoqda.",
+    "recordingUnsupported": "Bu brauzerda audio yozib olish qo‘llab-quvvatlanmaydi.",
+    "recordingError": "Mikrofon ruxsati rad etildi yoki mikrofon mavjud emas.",
+    "simulatedInterviewer": "Simulyatsiya qilingan suhbatdosh — haqiqiy rekruter emas.",
+    "minutesRemaining": "Yana {minutes} daqiqa qoldi.",
+    "lessThanMinuteRemaining": "Bir daqiqadan kam vaqt qoldi."
+  },
+  "results": {
+    "title": "Suhbat natijalari",
+    "score": "Mashq bahosi",
+    "demoNotice": "Mahalliy mashq tahlili — demo rejimi. Baholar ta’limiy mashq uchun, ishga qabul qarori emas.",
+    "matched": "Topilgan tushunchalar",
+    "missing": "Yetishmayotgan tushunchalar",
+    "suggestions": "Takliflar",
+    "backToDashboard": "Bosh sahifaga"
+  },
+  "dashboard": {
+    "welcome": "Xush kelibsiz",
+    "noData": "Hozircha mashq ma’lumotlari yo‘q. Birinchi suhbatni boshlang.",
+    "completedInterviews": "Yakunlangan suhbatlar",
+    "questionsAnswered": "Javob berilgan savollar",
+    "averageScore": "O‘rtacha mashq bahosi"
+  },
+  "profile": {
+    "title": "Profil",
+    "description": "Mahalliy profil sozlamalari",
+    "name": "Ism",
+    "profession": "Kasbiy yo‘nalish",
+    "experience": "Tajriba darajasi",
+    "save": "Saqlash"
+  },
+  "settings": {
+    "title": "Sozlamalar",
+    "description": "Ilova afzalliklarini boshqaring.",
+    "theme": "Mavzu",
+    "themeLight": "Yorug‘",
+    "themeDark": "Qorong‘i",
+    "themeSystem": "Tizim bo‘yicha"
+  },
+  "pricing": {
+    "eyebrow": "Rejalar",
+    "title": "Hozircha bepul mashq qiling",
+    "description": "InterviewAI mahalliy frontend tajribasi sifatida taqdim etiladi. Kelajakdagi tariflar hozircha faqat taklif.",
+    "futureNotice": "Pro va Career Plus narxlari kelajakda monetizatsiya qilish bo‘yicha takliflardir. To‘lov, obuna yoki tarifni faollashtirish mavjud emas.",
+    "perMonth": "/ oy",
+    "freeNote": "Hozir mavjud bo‘lgan mashq tajribasi",
+    "proposedLabel": "Kelajakdagi tarif taklifi",
+    "practiceCta": "Mashqni boshlash",
+    "noPayments": "Bu sahifada hech qanday to‘lov olinmaydi va to‘lov usuli so‘ralmaydi.",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "Bepul",
+        "description": "Mahalliy mashq vositalari bilan tanishing.",
+        "scope": "Hozirgi frontend demo tajribasida mavjud funksiyalar."
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "59,000 UZS",
+        "description": "Kelajakdagi tarif taklifi.",
+        "scope": "Imtiyozlar va foydalanish shartlari hali belgilanmagan."
+      },
+      "careerPlus": {
+        "name": "Career Plus",
+        "price": "129,000 UZS",
+        "description": "Kelajakdagi tarif taklifi.",
+        "scope": "Imtiyozlar va foydalanish shartlari hali belgilanmagan."
+      }
+    }
+  }
+}

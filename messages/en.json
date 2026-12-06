@@ -1,0 +1,205 @@
+{
+  "app": {
+    "name": "InterviewAI",
+    "tagline": "A confident step toward your next opportunity.",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "primaryNavigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation",
+    "footerNavigation": "Footer navigation",
+    "dashboard": "Dashboard",
+    "interview": "Interview",
+    "questions": "Questions",
+    "history": "History",
+    "settings": "Settings",
+    "pricing": "Pricing",
+    "language": "Choose language",
+    "languages": {
+      "uz": "O‘zbekcha",
+      "ru": "Русский",
+      "en": "English"
+    }
+  },
+  "landing": {
+    "eyebrow": "Interview preparation, in your hands",
+    "headline": "Prepare professionally for your job interview.",
+    "subhead": "Practice virtual interviews with InterviewAI, work through technical and HR questions, review your answers, and grow your knowledge.",
+    "ctaPrimary": "Start interview",
+    "ctaSecondary": "View demo",
+    "privacyNote": "Your practice stays on your device. No data is sent to external services.",
+    "previewTitle": "Practice preview",
+    "previewSubtitle": "A local interview experience",
+    "previewStatus": "Example",
+    "previewInterviewer": "Interviewer",
+    "previewQuestion": "Tell me about a time you solved a challenging problem.",
+    "previewYou": "You",
+    "previewAnswer": "Briefly describe the situation, your contribution, and the outcome.",
+    "previewDraft": "Sample answer",
+    "previewSaved": "Example",
+    "previewFootnote": "This is a product preview. Assessment is for practice and is not a hiring decision.",
+    "featuresEyebrow": "Practice tools",
+    "featuresTitle": "A stronger interview starts with preparation",
+    "featuresDescription": "Practice with purpose, review your answers, and improve at your own pace.",
+    "features": {
+      "practice": {
+        "title": "Virtual interview practice",
+        "description": "Answer interview questions for different roles in writing or by voice, and guide your own practice."
+      },
+      "questionBank": {
+        "title": "Technical and HR questions",
+        "description": "Explore questions about professional knowledge and experience, and save the ones to revisit."
+      },
+      "feedback": {
+        "title": "Local analysis and notes",
+        "description": "Get a rule-based review of answer topics and capture ideas for your next practice session."
+      }
+    },
+    "stepsEyebrow": "A simple start",
+    "stepsTitle": "From practice to confidence",
+    "stepsDescription": "Choose a goal, work through questions, and keep building your skills.",
+    "steps": {
+      "one": {
+        "title": "Set up your interview",
+        "description": "Choose a role, experience level, and practice format that works for you."
+      },
+      "two": {
+        "title": "Answer the questions",
+        "description": "Respond in writing or with your microphone, with or without a timer."
+      },
+      "three": {
+        "title": "Review your practice",
+        "description": "Explore the local practice analysis, save your answers, and plan what to work on next."
+      }
+    },
+    "faqEyebrow": "Frequently asked questions",
+    "faqTitle": "A few things to know before you start",
+    "faq": {
+      "local": {
+        "question": "Where is my data stored?",
+        "answer": "Practice answers and preferences are designed to stay in this browser on your device. This frontend experience does not require an account or server."
+      },
+      "analysis": {
+        "question": "Is the analysis powered by real AI?",
+        "answer": "No. Results use local keyword and rule-based analysis. This is demo-mode practice feedback, not professional hiring guidance or an AI evaluation."
+      },
+      "languages": {
+        "question": "Which languages can I use?",
+        "answer": "The interface is available in Uzbek, Russian, and English. The language of interview questions depends on the options available in setup."
+      }
+    },
+    "closingTitle": "Get ready for your next interview today",
+    "closingDescription": "Start your first practice session and keep preparing at your own pace.",
+    "footerNote": "Frontend product. All practice runs locally."
+  },
+  "setup": {
+    "title": "Configure your interview",
+    "profession": "Target profession",
+    "experience": "Experience level",
+    "language": "Interview language",
+    "difficulty": "Difficulty",
+    "questionCount": "Questions",
+    "duration": "Duration (minutes)",
+    "answerMode": "Answer mode",
+    "timerEnabled": "Enable timer",
+    "start": "Start interview"
+  },
+  "experience": {
+    "beginner": "Beginner",
+    "intern": "Intern",
+    "junior": "Junior",
+    "middle": "Middle",
+    "senior": "Senior"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "answerMode": {
+    "written": "Written",
+    "audio": "Audio",
+    "mixed": "Mixed"
+  },
+  "session": {
+    "questionOf": "Question {current} of {total}",
+    "timeRemaining": "Time remaining",
+    "answerPlaceholder": "Write your answer here…",
+    "skip": "Skip",
+    "next": "Next",
+    "finish": "Finish",
+    "exit": "Exit interview",
+    "recordStart": "Start recording",
+    "recordStop": "Stop recording",
+    "playback": "Play last recording",
+    "recordingStatus": "Recording audio.",
+    "recordingUnsupported": "Audio recording is not supported in this browser.",
+    "recordingError": "Microphone permission was denied or the microphone is unavailable.",
+    "simulatedInterviewer": "Simulated interviewer — not a real recruiter.",
+    "minutesRemaining": "{minutes} minutes remaining.",
+    "lessThanMinuteRemaining": "Less than one minute remaining."
+  },
+  "results": {
+    "title": "Interview results",
+    "score": "Practice score",
+    "demoNotice": "Local Practice Analysis — Demo Mode. Scores are educational practice assessments, not hiring decisions.",
+    "matched": "Matched concepts",
+    "missing": "Missing concepts",
+    "suggestions": "Suggestions",
+    "backToDashboard": "Back to dashboard"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "noData": "No practice data yet. Start your first interview to see metrics here.",
+    "completedInterviews": "Completed interviews",
+    "questionsAnswered": "Questions answered",
+    "averageScore": "Average practice score"
+  },
+  "profile": {
+    "title": "Profile",
+    "description": "Local profile settings",
+    "name": "Name",
+    "profession": "Career focus",
+    "experience": "Experience level",
+    "save": "Save"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your app preferences.",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System"
+  },
+  "pricing": {
+    "eyebrow": "Plans",
+    "title": "Practice for free for now",
+    "description": "InterviewAI is offered as a local-first frontend experience. Future pricing is only a proposal.",
+    "futureNotice": "The Pro and Career Plus prices are proposals for possible future monetization. Payments, subscriptions, and plan activation are not available.",
+    "perMonth": "/ month",
+    "freeNote": "Practice experience available today",
+    "proposedLabel": "Proposed future plan",
+    "practiceCta": "Start practicing",
+    "noPayments": "No payment is collected and no payment method is requested on this page.",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "Free",
+        "description": "Explore local practice tools.",
+        "scope": "Features available in the current frontend demo."
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "59,000 UZS",
+        "description": "A proposed future tier.",
+        "scope": "Benefits and terms have not been defined."
+      },
+      "careerPlus": {
+        "name": "Career Plus",
+        "price": "129,000 UZS",
+        "description": "A proposed future tier.",
+        "scope": "Benefits and terms have not been defined."
+      }
+    }
+  }
+}
